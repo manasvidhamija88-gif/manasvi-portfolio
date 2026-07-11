@@ -1,0 +1,29 @@
+.hero {
+    min-height: 100vh;
+    background: #070B14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-intro {
+    font-size: 1.2rem;
+    color: #4DA8FF;
+    margin-bottom: 12px;
+}
+
+.hero-name {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.hero-role {
+    font-size: 1.2rem;
+    color: #b3b8c5;
+}

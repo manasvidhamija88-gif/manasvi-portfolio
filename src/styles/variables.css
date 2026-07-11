@@ -1,0 +1,28 @@
+:root {
+
+  /* Colors */
+  --bg-primary: #070B14;
+  --bg-secondary: #111827;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #B3B8C5;
+
+  --accent-blue: #4DA8FF;
+  --accent-purple: #8B5CF6;
+
+  --glass-bg: rgba(255,255,255,0.08);
+  --glass-border: rgba(255,255,255,0.15);
+
+  /* Fonts */
+  --font-main: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+
+  /* Radius */
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+
+  /* Transition */
+  --transition: all .35s ease;
+
+}
