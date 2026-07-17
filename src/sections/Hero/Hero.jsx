@@ -1,18 +1,23 @@
+import "./Hero.css";
+
+import HeroBackground from "./HeroBackground";
+import HeroContent from "./HeroContent";
+import HeroImage from "./HeroImage";
+
 function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-[#070B14]">
-      <div className="text-center">
-        <p className="text-blue-400 text-xl mb-4">
-          Hello, I'm
-        </p>
+    <section
+      id="home"
+      className="hero relative min-h-screen overflow-hidden"
+      aria-label="Hero Section"
+    >
+      {/* Animated Background */}
+      <HeroBackground />
 
-        <h1 className="text-7xl font-bold">
-          Manasvi Dhamija
-        </h1>
-
-        <p className="text-gray-400 mt-6 text-xl">
-          Building intelligent digital experiences.
-        </p>
+      {/* Main Hero Content */}
+      <div className="hero-container">
+        <HeroContent />
+        <HeroImage />
       </div>
     </section>
   );
