@@ -6,7 +6,7 @@ import Navbar from "./components/layout/Navbar";
 import Hero from "./sections/Hero/Hero";
 import About from "./sections/About/About";
 import Skills from "./sections/Skills/Skills";
-import Experience from "./sections/Experience/Experience";
+import Journey from "./sections/Journey/Journey";
 import Projects from "./sections/Projects/Projects";
 import Contact from "./sections/Contact/Contact";
 import Footer from "./sections/Footer/Footer";
@@ -22,12 +22,17 @@ function App() {
   return (
     <>
       <Navbar />
+
       <Hero />
+
       <About />
+
       <Skills />
-      <Experience />
+      <Journey />
       <Projects />
+
       <Contact />
+
       <Footer />
     </>
   );

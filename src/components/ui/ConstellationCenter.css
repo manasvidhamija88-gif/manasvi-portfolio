@@ -1,0 +1,135 @@
+.constellation-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+}
+
+.center-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(18, 18, 35, 0.95);
+  border: 2px solid rgba(96, 165, 250, 0.5);
+
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 0 30px rgba(96, 165, 250, 0.35),
+    inset 0 0 15px rgba(255,255,255,0.05);
+}
+
+.center-glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    rgba(96,165,250,0.35),
+    transparent 70%
+  );
+
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+.pulse-ring {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+  border: 1px solid rgba(96,165,250,.25);
+
+  animation: pulse 4s linear infinite;
+}
+
+.ring1 {
+  width: 180px;
+  height: 180px;
+}
+
+.ring2 {
+  width: 230px;
+  height: 230px;
+  animation-delay: 2s;
+}
+
+@keyframes pulse {
+
+  0% {
+    transform: translate(-50%, -50%) scale(.9);
+    opacity: .6;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1.25);
+    opacity: 0;
+  }
+
+}
+
+@keyframes glowPulse {
+
+  0%,100% {
+    opacity: .5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+}
+
+@media (max-width:768px){
+
+.center-circle{
+
+width:110px;
+height:110px;
+
+font-size:20px;
+
+}
+
+.center-glow{
+
+width:180px;
+height:180px;
+
+}
+
+.ring1{
+
+width:140px;
+height:140px;
+
+}
+
+.ring2{
+
+width:180px;
+height:180px;
+
+}
+
+}

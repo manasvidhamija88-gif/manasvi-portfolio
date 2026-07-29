@@ -1,105 +1,54 @@
-import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+import { contactData } from "./data";
+import Card from "./Card";
+import Form from "./Form";
 
-function Contact() {
+const Contact = () => {
   return (
     <section
       id="contact"
-      className="bg-[#070B14] py-24 px-8"
-      data-aos="fade-up"
+      className="relative min-h-screen bg-[#050816] py-24 px-6"
     >
-      <div className="max-w-5xl mx-auto">
+      {/* Background Glow */}
+      <div className="absolute left-1/2 top-32 h-72 w-72 -translate-x-1/2 rounded-full bg-cyan-500/10 blur-3xl"></div>
 
-        <h4 className="text-blue-400 text-center mb-2 text-lg">
-          CONTACT
-        </h4>
+      <div className="relative z-10 mx-auto max-w-7xl">
+        {/* Heading */}
+        <div className="text-center">
+          <h2 className="text-5xl font-bold text-white">
+            Let's Build Something{" "}
+            <span className="text-cyan-400">Great Together</span>
+          </h2>
 
-        <h2 className="text-5xl font-bold text-center text-white mb-16">
-          Let's Connect
-        </h2>
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-gray-400">
+            I'm always open to internship opportunities, exciting projects,
+            and meaningful collaborations. Feel free to reach out—I'd love to
+            connect with you.
+          </p>
 
-        <div className="grid md:grid-cols-2 gap-12">
+          {/* Availability Badge */}
+          <div className="mt-8 flex items-center justify-center gap-3">
+            <span className="h-3 w-3 rounded-full bg-green-400 animate-pulse"></span>
 
-          {/* Left */}
-          <div>
-
-            <h3 className="text-3xl font-bold text-white mb-6">
-              Get in Touch
-            </h3>
-
-            <p className="text-gray-400 leading-8">
-              I'm always open to discussing new opportunities,
-              collaborations, internships, or exciting projects.
-            </p>
-
-            <div className="mt-10 space-y-5">
-
-              <a
-                href="mailto:manasvidhamija88@gmail.com"
-                className="flex items-center gap-4 text-gray-300 hover:text-blue-400"
-              >
-                <FaEnvelope />
-                manasvidhamija88@gmail.com
-              </a>
-
-              <a
-                href="https://github.com/manasvidhamija88-gif"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-4 text-gray-300 hover:text-blue-400"
-              >
-                <FaGithub />
-                GitHub
-              </a>
-
-              <a
-                href="https://www.linkedin.com/in/manasvi-dhamija8-0b298931b/"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-4 text-gray-300 hover:text-blue-400"
-              >
-                <FaLinkedin />
-                LinkedIn
-              </a>
-
-            </div>
-
+            <span className="font-medium text-gray-300">
+              Available for Internships & Collaborations
+            </span>
           </div>
-
-          {/* Right */}
-
-          <form className="space-y-5">
-
-            <input
-              type="text"
-              placeholder="Your Name"
-              className="w-full bg-[#111827] p-4 rounded-xl border border-gray-700 focus:border-blue-500 outline-none"
-            />
-
-            <input
-              type="email"
-              placeholder="Your Email"
-              className="w-full bg-[#111827] p-4 rounded-xl border border-gray-700 focus:border-blue-500 outline-none"
-            />
-
-            <textarea
-              rows="6"
-              placeholder="Your Message"
-              className="w-full bg-[#111827] p-4 rounded-xl border border-gray-700 focus:border-blue-500 outline-none"
-            ></textarea>
-
-            <button
-              className="bg-blue-600 px-8 py-3 rounded-xl hover:bg-blue-700 transition"
-            >
-              Send Message
-            </button>
-
-          </form>
-
         </div>
 
+        {/* Contact Cards */}
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {contactData.map((item) => (
+            <Card key={item.id} {...item} />
+          ))}
+        </div>
+
+        {/* Contact Form */}
+        <div className="mx-auto mt-16 max-w-3xl">
+          <Form />
+        </div>
       </div>
     </section>
   );
-}
+};
 
 export default Contact;

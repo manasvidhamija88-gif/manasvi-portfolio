@@ -1,86 +1,98 @@
-import profile from "../../assets/images/manasvi.jpg";
+import React from "react";
+import "./About.css";
+import Dashboard from "./Dashboard";
 
-function About() {
+const About = () => {
   return (
-    <section
-      id="about"
-      className="min-h-screen bg-[#070B14] flex items-center justify-center px-8 py-20"
-      data-aos="fade-up"
-    >
-      <div className="max-w-6xl w-full grid md:grid-cols-2 gap-16 items-center">
+    <section className="about" id="about">
+      <div className="about-container">
 
         {/* Left Side */}
-        <div className="flex justify-center">
-          <img
-            src={profile}
-            alt="Manasvi"
-            className="w-80 h-96 object-cover rounded-3xl border-2 border-blue-500 shadow-2xl hover:scale-105 transition duration-500"
-          />
+        <div className="about-left">
+          <Dashboard />
         </div>
 
         {/* Right Side */}
-        <div>
+        <div className="about-right">
 
-          <h4 className="text-blue-400 text-lg mb-2">
-            ABOUT ME
-          </h4>
+          <span className="about-tag">ABOUT ME</span>
 
-          <h2 className="text-5xl font-bold text-white mb-6">
-            Who am I?
+          <h2 className="about-title">
+            Building Digital Experiences That
+            <span> Make an Impact.</span>
           </h2>
 
-          <p className="text-gray-400 leading-8 text-lg">
-            I'm <span className="text-white font-semibold">Manasvi Dhamija</span>,
-            a Computer Science student passionate about Full Stack Development,
-            Artificial Intelligence, and building impactful digital solutions.
+          <p className="about-description">
+            I'm <strong>Manasvi Dhamija</strong>, a B.Tech Computer Science
+            Engineering student passionate about building modern,
+            responsive and user-friendly web applications. I enjoy solving
+            real-world problems through clean code and creative design.
           </p>
 
-          <p className="text-gray-400 leading-8 text-lg mt-6">
-            I enjoy solving real-world problems through technology and constantly
-            learning new tools to become a better software engineer.
+          <p className="about-description">
+            Currently focused on <strong>Full Stack Development</strong> and
+            <strong> Artificial Intelligence</strong>, while continuously
+            learning new technologies to build impactful digital products.
           </p>
 
-          <div className="grid grid-cols-2 gap-6 mt-10">
+         <div className="quick-facts">
 
-            <div>
-              <h3 className="text-white font-semibold">Education</h3>
-              <p className="text-gray-400">
-                B.Tech CSE
-              </p>
-            </div>
+  <div className="fact-card">
+    <div className="fact-icon">🎓</div>
+    <div>
+      <h4>Education</h4>
+      <p>B.Tech Computer Science Engineering</p>
+    </div>
+  </div>
 
-            <div>
-              <h3 className="text-white font-semibold">University</h3>
-              <p className="text-gray-400">
-                Chandigarh University
-              </p>
-            </div>
+  <div className="fact-card">
+    <div className="fact-icon">💻</div>
+    <div>
+      <h4>Specialization</h4>
+      <p>Full Stack Development</p>
+    </div>
+  </div>
 
-            <div>
-              <h3 className="text-white font-semibold">Interest</h3>
-              <p className="text-gray-400">
-                AI • Web Development
-              </p>
-            </div>
+  <div className="fact-card">
+    <div className="fact-icon">🚀</div>
+    <div>
+      <h4>Projects Built</h4>
+      <p>15+ Personal & Academic Projects</p>
+    </div>
+  </div>
 
-            <div>
-              <h3 className="text-white font-semibold">Location</h3>
-              <p className="text-gray-400">
-                India
-              </p>
-            </div>
+  <div className="fact-card">
+    <div className="fact-icon">🤖</div>
+    <div>
+      <h4>Currently Learning</h4>
+      <p>AI • Machine Learning • System Design</p>
+    </div>
+  </div>
+
+</div>
+
+          <div className="about-buttons">
+
+            <a
+              href="/resume.pdf"
+              className="primary-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download Resume
+            </a>
+
+            <a href="#projects" className="secondary-btn">
+              View Projects
+            </a>
 
           </div>
-
-          <button className="mt-10 px-8 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 transition text-white font-semibold">
-            Download Resume
-          </button>
 
         </div>
 
       </div>
     </section>
   );
-}
+};
 
 export default About;

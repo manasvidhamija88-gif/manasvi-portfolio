@@ -1,0 +1,39 @@
+.constellation-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.line {
+  stroke: rgba(255, 255, 255, 0.15);
+  stroke-width: 2;
+  fill: none;
+
+  stroke-dasharray: 8 8;
+  animation: moveDash 10s linear infinite;
+
+  transition: stroke 0.35s ease,
+              stroke-width 0.35s ease;
+}
+
+.line.active {
+  stroke: #60a5fa;
+  stroke-width: 3;
+
+  filter: drop-shadow(0 0 8px rgba(96,165,250,.9));
+}
+
+@keyframes moveDash {
+
+  from {
+    stroke-dashoffset: 100;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+
+}

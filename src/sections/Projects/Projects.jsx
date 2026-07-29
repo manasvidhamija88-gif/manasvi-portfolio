@@ -1,46 +1,5 @@
-import {
-  FaGithub,
-  FaExternalLinkAlt,
-} from "react-icons/fa";
-
-const projects = [
-  {
-    title: "ResumeGenie",
-    description:
-      "AI-powered resume builder with customizable templates, live preview, and resume optimization.",
-    tech: "HTML • CSS • JavaScript",
-    github: "https://github.com/manasvidhamija88-gif/ResumeGenie.git",
-    demo: "#",
-  },
-
-  {
-    title: "LearnCodeHub",
-    description:
-      "Beginner-friendly coding learning platform with quizzes and interactive coding practice.",
-    tech: "HTML • CSS • JavaScript",
-    github:
-      "https://github.com/manasvidhamija88-gif/LearnCode-Hub.git",
-    demo: "#",
-  },
-
-  {
-    title: "Snake Game",
-    description:
-      "Classic Snake Game built using HTML, CSS and JavaScript with score tracking.",
-    tech: "HTML • CSS • JavaScript",
-    github: "#",
-    demo: "#",
-  },
-
-  {
-    title: "Stone Paper Scissors",
-    description:
-      "Interactive browser game with responsive UI and game logic.",
-    tech: "HTML • CSS • JavaScript",
-    github: "#",
-    demo: "#",
-  },
-];
+import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { projects } from "../../data/projects";
 
 function Projects() {
   return (
@@ -61,27 +20,38 @@ function Projects() {
 
         <div className="grid md:grid-cols-2 gap-10">
 
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <div
-              key={index}
-              className="bg-[#111827] rounded-3xl p-8 border border-gray-700 hover:border-blue-500 transition hover:-translate-y-2"
+              key={project.id}
+              className="bg-[#111827] rounded-3xl p-8 border border-gray-700 hover:border-blue-500 transition duration-300 hover:-translate-y-2"
             >
               <h3 className="text-3xl text-white font-bold">
                 {project.title}
               </h3>
 
+              <h4 className="text-blue-400 mt-2 font-medium">
+                {project.subtitle}
+              </h4>
+
               <p className="text-gray-400 mt-5 leading-7">
                 {project.description}
               </p>
 
-              <p className="text-blue-400 mt-5">
-                {project.tech}
-              </p>
+              <div className="flex flex-wrap gap-2 mt-5">
+                {project.tech.map((tech, index) => (
+                  <span
+                    key={index}
+                    className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-300 text-sm"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
 
               <div className="flex gap-5 mt-8">
 
                 <a
-                  href={project.github}
+                  href={project.github || "#"}
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 bg-blue-600 px-5 py-3 rounded-xl hover:bg-blue-700 transition"
@@ -91,7 +61,7 @@ function Projects() {
                 </a>
 
                 <a
-                  href={project.demo}
+                  href={project.live || "#"}
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 border border-blue-500 px-5 py-3 rounded-xl hover:bg-blue-600 transition"

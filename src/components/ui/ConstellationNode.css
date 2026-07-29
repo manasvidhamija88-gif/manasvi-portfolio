@@ -1,0 +1,125 @@
+.constellation-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.node-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(20, 20, 32, 0.9);
+  border: 2px solid rgba(255,255,255,.15);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  backdrop-filter: blur(12px);
+
+  transition: .4s ease;
+}
+
+.node-icon{
+  font-size:32px;
+  color:white;
+}
+
+.node-glow{
+  position:absolute;
+  width:110px;
+  height:110px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+
+  background: radial-gradient(
+      rgba(120,160,255,.45),
+      transparent 70%
+  );
+
+  opacity:0;
+  transition:.4s;
+}
+
+.node-tooltip{
+  position:absolute;
+
+  left:50%;
+  bottom:95px;
+
+  transform:translateX(-50%);
+
+  background:#111827;
+  color:white;
+
+  padding:10px 14px;
+  border-radius:12px;
+
+  text-align:center;
+
+  min-width:120px;
+
+  opacity:0;
+  pointer-events:none;
+
+  transition:.3s;
+}
+
+.node-tooltip h4{
+  margin:0;
+  font-size:15px;
+}
+
+.node-tooltip span{
+  font-size:12px;
+  color:#cbd5e1;
+}
+
+.constellation-node:hover .node-circle{
+  transform:scale(1.12);
+  border-color:#60a5fa;
+  box-shadow:
+      0 0 25px rgba(96,165,250,.55);
+}
+
+.constellation-node:hover .node-glow{
+  opacity:1;
+}
+
+.constellation-node:hover .node-tooltip{
+  opacity:1;
+  bottom:105px;
+}
+
+.constellation-node.active .node-circle{
+  border-color:#60a5fa;
+
+  box-shadow:
+      0 0 35px rgba(96,165,250,.65);
+}
+
+@media(max-width:768px){
+
+.node-circle{
+
+width:58px;
+height:58px;
+
+}
+
+.node-icon{
+
+font-size:26px;
+
+}
+
+.node-tooltip{
+
+display:none;
+
+}
+
+}

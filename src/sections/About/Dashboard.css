@@ -1,0 +1,217 @@
+/* ===========================
+   VS Code Editor
+=========================== */
+
+.code-editor {
+  width: 100%;
+  max-width: 520px;
+  background: #0d1117;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0,0,0,.45);
+  animation: floating 5s ease-in-out infinite;
+  position: relative;
+}
+
+.code-editor::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  background:#00c2ff;
+  filter:blur(110px);
+  opacity:.12;
+  right:-80px;
+  top:-80px;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.editor-header{
+  height:52px;
+  background:#161b22;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 18px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.editor-buttons{
+  display:flex;
+  gap:8px;
+}
+
+.editor-buttons span{
+  width:12px;
+  height:12px;
+  border-radius:50%;
+}
+
+.red{
+  background:#ff5f57;
+}
+
+.yellow{
+  background:#febc2e;
+}
+
+.green{
+  background:#28c840;
+}
+
+.file-name{
+  color:#9da5b4;
+  font-size:14px;
+  font-weight:500;
+}
+
+/* ===========================
+   Code Area
+=========================== */
+
+.editor-body{
+  padding:28px;
+  font-family: "Fira Code", monospace;
+  font-size:15px;
+  line-height:2;
+}
+
+.line{
+  color:#d4d4d4;
+}
+
+.indent{
+  padding-left:24px;
+}
+
+.double-indent{
+  padding-left:48px;
+}
+
+/* Syntax Highlighting */
+
+.keyword{
+  color:#c586c0;
+}
+
+.variable{
+  color:#4fc1ff;
+}
+
+.property{
+  color:#9cdcfe;
+}
+
+.string{
+  color:#ce9178;
+}
+
+.boolean{
+  color:#4ec9b0;
+}
+
+.bracket{
+  color:#ffd700;
+}
+
+/* Cursor */
+
+.cursor{
+  color:#00c2ff;
+  animation: blink .9s infinite;
+  font-weight:bold;
+}
+
+@keyframes blink{
+
+  0%,100%{
+      opacity:1;
+  }
+
+  50%{
+      opacity:0;
+  }
+
+}
+
+/* ===========================
+   Tech Stack
+=========================== */
+
+.tech-stack{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:22px;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+
+.tech-stack span{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:white;
+  padding:8px 16px;
+  border-radius:30px;
+  font-size:13px;
+  transition:.35s;
+  cursor:default;
+}
+
+.tech-stack span:hover{
+
+  background:#00c2ff;
+  color:#070b14;
+  transform:translateY(-4px);
+
+}
+
+/* ===========================
+   Floating Animation
+=========================== */
+
+@keyframes floating{
+
+  0%{
+      transform:translateY(0px);
+  }
+
+  50%{
+      transform:translateY(-12px);
+  }
+
+  100%{
+      transform:translateY(0px);
+  }
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.code-editor{
+
+    max-width:100%;
+
+}
+
+.editor-body{
+
+    font-size:13px;
+    padding:20px;
+
+}
+
+.file-name{
+
+    display:none;
+
+}
+
+}
