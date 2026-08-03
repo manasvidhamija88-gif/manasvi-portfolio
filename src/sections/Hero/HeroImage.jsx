@@ -26,50 +26,7 @@ function HeroImage() {
         className="absolute w-[520px] h-[520px] rounded-full bg-gradient-to-r from-blue-600/25 via-violet-500/20 to-cyan-500/25 blur-[120px]"
       />
 
-      {/* Floating Badges */}
-
-      <FloatingBadge
-        title="React"
-        icon="⚛️"
-        delay={0.2}
-        className="absolute top-[10%] left-[4%]"
-      />
-
-      <FloatingBadge
-        title="Python"
-        icon="🐍"
-        delay={0.5}
-        className="absolute bottom-[18%] left-[6%]"
-      />
-
-      <FloatingBadge
-        title="OpenAI"
-        icon="🤖"
-        delay={0.8}
-        className="absolute top-[10%] right-[4%]"
-      />
-
-      <FloatingBadge
-        title="AI"
-        icon="🧠"
-        delay={1}
-        className="absolute bottom-[18%] right-[6%]"
-      />
-
-      <FloatingBadge
-        title="TensorFlow"
-        icon="📊"
-        delay={1.3}
-        className="absolute top-[48%] -left-2"
-      />
-
-      <FloatingBadge
-        title="Full Stack"
-        icon="💻"
-        delay={1.6}
-        className="absolute top-[55%] -right-2"
-      />
-
+     
       {/* Portrait */}
 
       <motion.div
